@@ -19,7 +19,7 @@ node_modules/
 /reports/
 /allure-results/
 /allure-report/
-/custom-report/
+#/custom-report/
 
 #  Tool / IDE config (local caches, not project files) 
 .claude/
